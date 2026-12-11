@@ -111,7 +111,6 @@ if (isLiveServer) {
 
     const now = new Date().toLocaleString();
     setCookie("lastOnline", now, 30);
-    lastOnline.textContent = now;
 
 } else {
     heroTitle.textContent = "SYSTEM OFFLINE";
